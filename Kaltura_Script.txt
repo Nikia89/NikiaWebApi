@@ -1,0 +1,17 @@
+Hello, my name is Nikia Walters, and this is my ASP.NET WebAPI assignment.
+
+For this project I created a .NET 10 Web API using Entity Framework Core with a Code First database approach. My project uses Git as the code repository, and I created two separate tables with two separate controllers.
+
+The first table is StudentInfo. It includes my full name, college and program, year in program, favorite major course, and favorite elective course.
+
+The second table is Favorites. It includes fireworks, favorite bands, favorite NASCAR drivers, favorite football team, and favorite roller coasters.
+
+I am using NSwag to view and test my API endpoints. I will now demonstrate the CRUD operations for both controllers.
+
+First, I will use GET to read records. If I leave the id blank or use zero, the API returns the first five results. If I enter a specific id, it returns one record.
+
+Next, I will use POST to create a new record. Then I will use PUT to update an existing record. Finally, I will use DELETE to remove a record.
+
+Now I will repeat those same CRUD operations for the second controller, Favorites. This shows that both controllers can create, read, update, and delete records from their own database tables.
+
+That completes my demonstration of the ASP.NET WebAPI assignment.
